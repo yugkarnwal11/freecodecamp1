@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #1f2937;
+}
+header {
+    padding: 20px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+/* Four columns on desktop */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+.product-card {
+    padding: 18px;
+    background: white;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 8px #00000015;
+}
+.product-icon {
+    display: grid;
+    place-items: center;
+    height: 130px;
+    background: #e0eaff;
+    border-radius: 8px;
+    font-size: 52px;
+}
+.product-card h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+.product-card p {
+    color: #4b5563;
+}
+.product-card strong {
+    color: #b42318;
+    font-size: 19px;
+}
+/* Two columns on tablets */
+@media (max-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+/* One column on mobiles */
+@media (max-width: 600px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,54 @@
+/* Outer bordered box matching the manual output */
+.container {
+    border: 1px solid #000000;
+    padding: 8px;
+    margin: 20px;
+}
+
+/* Full-width block header */
+.header {
+    display: block;
+    background-color: #dcdcdc;
+    border: 1px solid #999999;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+/* Inline span inside header */
+.highlight {
+    display: inline;
+    color: #cc0000;
+}
+
+/* Row 1: Inline-Block Navigation Items */
+.nav-row-1 {
+    margin-bottom: 10px;
+}
+
+.nav-row-1 a {
+    display: inline-block;
+    background-color: #add8e6; /* Light blue */
+    color: #000000;
+    text-decoration: none;
+    padding: 5px 8px;
+    margin-right: 4px;
+    font-size: 15px;
+}
+
+/* Row 2: Floated Navigation Items */
+.nav-row-2 a {
+    float: left;
+    background-color: #90ee90; /* Light green */
+    color: #000000;
+    text-decoration: none;
+    padding: 5px 8px;
+    margin-right: 6px;
+    font-size: 15px;
+}
+
+/* Clear property to contain floated elements inside the border */
+.clear {
+    clear: both;
+}

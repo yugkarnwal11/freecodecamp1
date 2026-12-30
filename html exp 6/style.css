@@ -1,0 +1,92 @@
+/* Page styling with font, background color, and reset margin/padding */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #333333;
+}
+
+/* Header styling */
+header {
+    background-color: #1f2937;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Main product container using width, margin, padding, and border */
+.product-container {
+    width: 350px;
+    background-color: #ffffff;
+    margin: 40px auto;
+    padding: 20px;
+    border: 2px solid #dcdcdc;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Product image dimensions and border */
+.product-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 1px solid #eeeeee;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Product title styling */
+.product-title {
+    font-size: 20px;
+    color: #111827;
+    margin: 10px 0;
+}
+
+/* Product description styling */
+.product-description {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* Price styling */
+.product-price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e63946;
+    margin: 10px 0 20px 0;
+}
+
+.old-price {
+    font-size: 15px;
+    color: #888888;
+    text-decoration: line-through;
+    margin-left: 8px;
+}
+
+/* Add to Cart button styling */
+.buy-btn {
+    width: 100%;
+    height: 45px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background-color: #1d4ed8;
+}
+/* Keep the product card within narrow screens. */
+.product-container { box-sizing: border-box; max-width: calc(100% - 24px); }
+.buy-btn:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 3px; }
