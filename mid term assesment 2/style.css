@@ -1,0 +1,175 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+    padding: 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    border: 2px solid #253f68;
+    border-radius: 12px;
+    padding: 5px;
+    background-color: white;
+}
+
+header {
+    background-color: #203c68;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+header h2 {
+    font-size: 22px;
+}
+
+nav {
+    background-color: #294b7e;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 35px 20px;
+    margin: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.laptop {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.screen {
+    width: 85%;
+    height: 190px;
+    background-color: #1760aa;
+    border: 8px solid #333;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle {
+    width: 110px;
+    height: 110px;
+    background-color: #55b6d4;
+    border-radius: 50%;
+}
+
+.base {
+    width: 100%;
+    height: 20px;
+    background-color: #bfc3c7;
+    clip-path: polygon(10% 0, 90% 0, 100% 100%, 0 100%);
+}
+
+.details {
+    width: 50%;
+}
+
+.details h2 {
+    color: #243c60;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.details p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.details h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.details ul {
+    padding-left: 20px;
+    color: #555;
+    line-height: 25px;
+    font-size: 14px;
+}
+
+.bottom {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.bottom h2 {
+    color: #b44337;
+    font-size: 22px;
+    margin-right: 10px;
+}
+
+button {
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.buy {
+    background-color: #2582c4;
+}
+
+.cart {
+    background-color: #d18a20;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .product {
+        flex-direction: column;
+        margin: 10px;
+    }
+
+    .laptop,
+    .details {
+        width: 100%;
+    }
+
+    nav a {
+        margin-right: 10px;
+    }
+
+    .bottom {
+        justify-content: center;
+    }
+}
