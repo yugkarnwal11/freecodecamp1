@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopZone - discover everyday essentials, electronics, fashion and home products.">
+  <title>ShopZone | Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="top-strip">Welcome to ShopZone — Great finds, everyday prices!</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ShopZone home">Shop<span>Zone</span><small>everything you love</small></a>
+    <form class="search-bar" id="searchForm" role="search">
+      <label class="sr-only" for="searchInput">Search products</label>
+      <input id="searchInput" type="search" placeholder="Search for products, brands and more">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+    <div class="header-actions">
+      <a href="#products" class="header-link">Explore</a>
+      <button class="cart-button" id="cartButton" type="button" aria-label="Shopping cart">
+        🛒 <span>Cart</span> <b id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#products">Today's Picks</a>
+    <a href="#why-shop">Why ShopZone?</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY SHOPPING DESTINATION</p>
+        <h1>Find your next<br><span>favourite thing.</span></h1>
+        <p class="hero-description">Explore useful tech, fresh fashion and home essentials — all in one place.</p>
+        <a class="primary-button" href="#products">Explore products <span>→</span></a>
+        <div class="hero-note"><span>✓</span> Easy browsing &nbsp; <span>✓</span> Curated picks</div>
+      </div>
+      <div class="hero-art" aria-label="Shopping bags illustration">
+        <div class="art-circle"></div>
+        <div class="bag bag-back">S</div>
+        <div class="bag bag-front"><strong>SHOP</strong><span>your way</span></div>
+        <div class="floating-tag">GOOD<br>FINDS ✦</div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading">
+        <div><p class="eyebrow">BROWSE YOUR WAY</p><h2>Shop by category</h2></div>
+        <p>Pick a category to find what you need.</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Electronics"><span>🎧</span><b>Electronics</b><small>Gadgets & tech</small></button>
+        <button class="category-card" data-category="Fashion"><span>👟</span><b>Fashion</b><small>Style essentials</small></button>
+        <button class="category-card" data-category="Home"><span>🏡</span><b>Home & Living</b><small>Make it cosy</small></button>
+        <button class="category-card" data-category="Accessories"><span>⌚</span><b>Accessories</b><small>Finishing touches</small></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>Popular products</h2></div>
+        <button class="clear-filter" id="clearFilter" type="button">Show all products ↗</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-name="wireless headphones" data-category="Electronics">
+          <div class="product-image lavender"><span class="product-badge">Popular</span><span class="product-emoji">🎧</span></div>
+          <div class="product-info"><p class="product-category">ELECTRONICS</p><h3>Wireless Headphones</h3><p class="product-desc">Immersive sound for your everyday playlist.</p><div class="product-bottom"><strong>₹1,499</strong><button class="add-button" data-product="Wireless Headphones">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-name="classic wrist watch" data-category="Accessories">
+          <div class="product-image peach"><span class="product-badge">Bestseller</span><span class="product-emoji">⌚</span></div>
+          <div class="product-info"><p class="product-category">ACCESSORIES</p><h3>Classic Wrist Watch</h3><p class="product-desc">A clean, timeless look for every day.</p><div class="product-bottom"><strong>₹2,299</strong><button class="add-button" data-product="Classic Wrist Watch">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-name="everyday sneakers" data-category="Fashion">
+          <div class="product-image mint"><span class="product-badge">New</span><span class="product-emoji">👟</span></div>
+          <div class="product-info"><p class="product-category">FASHION</p><h3>Everyday Sneakers</h3><p class="product-desc">Comfort-first shoes for busy days.</p><div class="product-bottom"><strong>₹1,899</strong><button class="add-button" data-product="Everyday Sneakers">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-name="desk table lamp" data-category="Home">
+          <div class="product-image butter"><span class="product-badge">Featured</span><span class="product-emoji">💡</span></div>
+          <div class="product-info"><p class="product-category">HOME & LIVING</p><h3>Desk Table Lamp</h3><p class="product-desc">A warm glow for your favourite corner.</p><div class="product-bottom"><strong>₹999</strong><button class="add-button" data-product="Desk Table Lamp">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-name="smart speaker" data-category="Electronics">
+          <div class="product-image blue"><span class="product-emoji">🔊</span></div>
+          <div class="product-info"><p class="product-category">ELECTRONICS</p><h3>Smart Speaker</h3><p class="product-desc">Bring music and convenience together.</p><div class="product-bottom"><strong>₹2,799</strong><button class="add-button" data-product="Smart Speaker">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-name="everyday backpack" data-category="Fashion">
+          <div class="product-image rose"><span class="product-emoji">🎒</span></div>
+          <div class="product-info"><p class="product-category">FASHION</p><h3>Everyday Backpack</h3><p class="product-desc">Room for your essentials and more.</p><div class="product-bottom"><strong>₹1,299</strong><button class="add-button" data-product="Everyday Backpack">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-name="ceramic coffee mug" data-category="Home">
+          <div class="product-image butter"><span class="product-emoji">☕</span></div>
+          <div class="product-info"><p class="product-category">HOME & LIVING</p><h3>Ceramic Coffee Mug</h3><p class="product-desc">Make your coffee break a little better.</p><div class="product-bottom"><strong>₹399</strong><button class="add-button" data-product="Ceramic Coffee Mug">Add to cart +</button></div></div>
+        </article>
+        <article class="product-card" data-name="minimal sunglasses" data-category="Accessories">
+          <div class="product-image lavender"><span class="product-emoji">🕶️</span></div>
+          <div class="product-info"><p class="product-category">ACCESSORIES</p><h3>Minimal Sunglasses</h3><p class="product-desc">An easy finishing touch for sunny days.</p><div class="product-bottom"><strong>₹799</strong><button class="add-button" data-product="Minimal Sunglasses">Add to cart +</button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No products found. Try another search.</p>
+    </section>
+
+    <section class="why-section" id="why-shop">
+      <p class="eyebrow">A BETTER WAY TO BROWSE</p><h2>Shopping made simple.</h2>
+      <div class="benefit-grid">
+        <div><span>✦</span><h3>Curated collection</h3><p>Explore a thoughtfully selected range of everyday products.</p></div>
+        <div><span>⌕</span><h3>Easy discovery</h3><p>Use search and categories to find products quickly.</p></div>
+        <div><span>♡</span><h3>Made for you</h3><p>A clean, responsive experience on mobile and desktop.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <a class="brand footer-brand" href="#home">Shop<span>Zone</span></a>
+    <p>Your everyday place to discover something useful.</p>
+    <p class="footer-contact">Student HTML, CSS & JavaScript project · Contact: hello@shopzone.example</p>
+    <small>© 2027 ShopZone. Educational demo website.</small>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
